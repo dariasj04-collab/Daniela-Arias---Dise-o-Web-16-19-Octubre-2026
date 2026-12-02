@@ -36,7 +36,37 @@ Number ------> un número que no rwquiere poner comillas
 Boolean ------> true / false , se escribe sin comilla
 Undefined ------> variables que no están definidos, nosotros no lo identificamos, es la consola que lo indica, indica que un valor no esta definido en el código
 Null ------> para que no quede nada vacío, como una almohadilla
-NaN ------> datpo de error de que no se encuentra ningún valor numérico 
+NaN ------> dato de error de que no se encuentra ningún valor numérico 
+
+================
+
+Operadores
+
+*
++
+-
+/
+% módulo
+++
+--
+=
++=
+-=
+
+===============
+
+Operadores de comparación
+
+igual (==) ---> devuelve un true o false
+Estrictamente igual (===) ------> si realmente ambos datos son iguales
+No igual (!=)
+Estrictamente no igual (!==)
+Mayor (que >)
+Menos que <)
+Mayor (igual que >=)
+Menor (igual que <=)
+
+
 
 */
 
