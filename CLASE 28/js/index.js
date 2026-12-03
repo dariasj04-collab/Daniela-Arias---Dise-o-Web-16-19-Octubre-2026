@@ -1,6 +1,6 @@
 /*
 
-Operadores de comparación
+Operadores de comparación devuelve un dato tipo boolean
 
 igual (==) ---> devuelve un true o false
 Estrictamente igual (===) ------> si realmente ambos datos son iguales
