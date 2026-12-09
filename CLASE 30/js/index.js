@@ -7,9 +7,6 @@ document.getElementByID('miElemento')
 
 se trabajan ID's porque las clases se pueden reutilizar, los ID's no
 
-
-
-
 let title = document.getElementById('pepe')
 let parrafo = document.getElementById('juan')
 
