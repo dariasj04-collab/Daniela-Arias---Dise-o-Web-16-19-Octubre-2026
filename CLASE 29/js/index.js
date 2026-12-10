@@ -21,9 +21,6 @@ Funciones nombradas ---> se les coloca un identificador
 Funciones anónimas ----> no tienen un nombre ya que se declararan en una variable, si quiero ejecutarla utilizo la variable
 Funciones arrow ----> Es una manera mas limpia de declarar una variable () =>
 
-
-
-
 */
 
 /* Aquí es como se declara la función antes de ejecutarla */
@@ -57,6 +54,7 @@ nombrada(nombre, edad)
 
 let saludar = nombre => console.log('hola, ' + nombre) /* no se utilizan llaves  porque es una linea de código */
 saludar('Pedro')
+
 
 
 /* Docment = DOM */
