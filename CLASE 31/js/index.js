@@ -29,3 +29,14 @@ miBoton.addEventListener('click', (e) => {
 //}
 
 // BOM = browser object model (Dios del JS) //
+
+
+//unshift propiedad de array al inicio
+//Push propiedad de array al final 
+//Splice pide 3 valores, me permite borrar valores en el array, primer valor donde comienza, que quiero eliminar a partir de ese indice y por cual quiero sustituir lo que eliminé
+//indexOf nos permite buscar un elemento y nos devuelve su indice, si no se encuentra lo devuelve en -1
+//Reverse nos permite invertir el orden de los elementos dentro de un array
+//Join podemos unir los elementos de un array en una cadena de texto
+//forEach
+//Map ayuda a recorrer un array y ejecutar una funcion en cada elemento, la diferencia a forEach es que devuyelve un array nuevo con los resultados de la funcion que se ejecuto
+//Find podemos buscar un elemento en un array y si no lo encuentra devuelve un undefined
