@@ -51,13 +51,15 @@ let imageInput = document.getElementById('image-url')
 let uploadButton = document.getElementById('upload')
 let galleryGrid = document.getElementById('gallery-grid')
 
-let gallery = []
+let gallery = JSON.parse(localStorage.getItem('saved-gallery')) || []
+createGallery()
 
 uploadButton.addEventListener('click', (e) => {
     e.preventDefault()
 
     if (imageInput.value != /*no sea igual*/ '') {
         gallery.push(imageInput.value)
+        localStorage.setItem('saved-gallery', JSON.stringify(gallery))
         createGallery()
     } else {
         alert('Eres bobo o que?')
